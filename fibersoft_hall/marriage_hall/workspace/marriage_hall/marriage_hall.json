@@ -1,0 +1,345 @@
+{
+ "charts": [],
+ "content": "[{\"id\": \"AQlboj055f\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Marriage Hall</b></span>\", \"col\": 12}}, {\"id\": \"yweaO6BXyG\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Hall Planner\", \"col\": 3}}, {\"id\": \"ylACMPYVBz\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Hall Dashboard\", \"col\": 3}}, {\"id\": \"rtZEeliYFs\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Hall Booking\", \"col\": 3}}, {\"id\": \"49vkUqddoK\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Hall Inquiry\", \"col\": 3}}, {\"id\": \"VsDTFrstLA\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Booking Calendar\", \"col\": 3}}, {\"id\": \"UmoQ661UyV\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Booking Outstanding\", \"col\": 3}}, {\"id\": \"52DFrHe8VI\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Event Profitability\", \"col\": 3}}, {\"id\": \"XpS9PRujot\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Kitchen Requirement\", \"col\": 3}}, {\"id\": \"KQZ0T8zG4g\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"Sf93HrdYHa\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Masters, Transactions & Reports</b></span>\", \"col\": 12}}, {\"id\": \"fKswc2Z8uC\", \"type\": \"card\", \"data\": {\"card_name\": \"Bookings\", \"col\": 4}}, {\"id\": \"JRNhmrlTWX\", \"type\": \"card\", \"data\": {\"card_name\": \"Setup\", \"col\": 4}}, {\"id\": \"9qzmwFAzzt\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 4}}, {\"id\": \"XCbIbjgjbJ\", \"type\": \"card\", \"data\": {\"card_name\": \"Kitchen & Stock\", \"col\": 4}}]",
+ "creation": "2026-12-11 10:00:00",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "calendar",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Marriage Hall",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Bookings",
+   "link_count": 4,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hall Inquiry",
+   "link_count": 0,
+   "link_to": "Hall Inquiry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hall Booking",
+   "link_count": 0,
+   "link_to": "Hall Booking",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Payment Entry",
+   "link_count": 0,
+   "link_to": "Payment Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sales Invoice",
+   "link_count": 0,
+   "link_to": "Sales Invoice",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Setup",
+   "link_count": 7,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hall",
+   "link_count": 0,
+   "link_to": "Hall",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hall Shift",
+   "link_count": 0,
+   "link_to": "Hall Shift",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hall Event Type",
+   "link_count": 0,
+   "link_to": "Hall Event Type",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hall Menu Package",
+   "link_count": 0,
+   "link_to": "Hall Menu Package",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Hall Settings",
+   "link_count": 0,
+   "link_to": "Hall Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Item",
+   "link_count": 0,
+   "link_to": "Item",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "BOM",
+   "link_count": 0,
+   "link_to": "BOM",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reports",
+   "link_count": 6,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Hall Booking Register",
+   "link_count": 0,
+   "link_to": "Hall Booking Register",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Hall Booking Outstanding",
+   "link_count": 0,
+   "link_to": "Hall Booking Outstanding",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Hall Occupancy",
+   "link_count": 0,
+   "link_to": "Hall Occupancy",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Hall Event Profitability",
+   "link_count": 0,
+   "link_to": "Hall Event Profitability",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Hall Inquiry Analysis",
+   "link_count": 0,
+   "link_to": "Hall Inquiry Analysis",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Hall Kitchen Requirement",
+   "link_count": 0,
+   "link_to": "Hall Kitchen Requirement",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Kitchen & Stock",
+   "link_count": 4,
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Stock Entry",
+   "link_count": 0,
+   "link_to": "Stock Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Material Request",
+   "link_count": 0,
+   "link_to": "Material Request",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Purchase Invoice",
+   "link_count": 0,
+   "link_to": "Purchase Invoice",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Supplier",
+   "link_count": 0,
+   "link_to": "Supplier",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link",
+   "dependencies": ""
+  }
+ ],
+ "modified": "2026-12-11 10:00:00",
+ "modified_by": "Administrator",
+ "module": "Marriage Hall",
+ "name": "Marriage Hall",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 30.0,
+ "shortcuts": [
+  {
+   "color": "Purple",
+   "label": "Hall Planner",
+   "link_to": "hall-planner",
+   "type": "Page"
+  },
+  {
+   "color": "Pink",
+   "label": "Hall Dashboard",
+   "link_to": "hall-dashboard",
+   "type": "Page"
+  },
+  {
+   "color": "Blue",
+   "label": "Hall Booking",
+   "link_to": "Hall Booking",
+   "type": "DocType",
+   "doc_view": "List"
+  },
+  {
+   "color": "Orange",
+   "label": "Hall Inquiry",
+   "link_to": "Hall Inquiry",
+   "type": "DocType",
+   "doc_view": "List"
+  },
+  {
+   "color": "Cyan",
+   "label": "Booking Calendar",
+   "link_to": "Hall Booking",
+   "type": "DocType",
+   "doc_view": "Calendar"
+  },
+  {
+   "color": "Red",
+   "label": "Booking Outstanding",
+   "link_to": "Hall Booking Outstanding",
+   "type": "Report"
+  },
+  {
+   "color": "Green",
+   "label": "Event Profitability",
+   "link_to": "Hall Event Profitability",
+   "type": "Report"
+  },
+  {
+   "color": "Yellow",
+   "label": "Kitchen Requirement",
+   "link_to": "Hall Kitchen Requirement",
+   "type": "Report"
+  }
+ ],
+ "title": "Marriage Hall"
+}

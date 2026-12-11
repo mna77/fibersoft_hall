@@ -1,0 +1,234 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "field:hall_name",
+ "creation": "2026-12-11 10:23:05.825135",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tab_details",
+  "hall_name",
+  "hall_code",
+  "hall_type",
+  "is_active",
+  "cb_1",
+  "seating_capacity",
+  "max_capacity",
+  "min_guests",
+  "color",
+  "cb_2",
+  "image",
+  "cost_center",
+  "sb_combined",
+  "is_combined",
+  "components",
+  "sb_rates",
+  "rates",
+  "tab_facilities",
+  "amenities",
+  "description",
+  "tab_blackout",
+  "blackouts"
+ ],
+ "fields": [
+  {
+   "fieldname": "tab_details",
+   "fieldtype": "Tab Break",
+   "label": "Details"
+  },
+  {
+   "fieldname": "hall_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Hall Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "description": "Shown on the planner (e.g. GH, CH, LAWN)",
+   "fieldname": "hall_code",
+   "fieldtype": "Data",
+   "label": "Short Code"
+  },
+  {
+   "default": "Banquet Hall",
+   "fieldname": "hall_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Hall Type",
+   "options": "Banquet Hall\nMarquee\nLawn\nRooftop\nPrivate Room\nCombined Hall"
+  },
+  {
+   "default": "1",
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Active"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "seating_capacity",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Seating Capacity",
+   "reqd": 1
+  },
+  {
+   "description": "Hard limit. Bookings above this need a Hall Manager.",
+   "fieldname": "max_capacity",
+   "fieldtype": "Int",
+   "label": "Maximum Capacity"
+  },
+  {
+   "fieldname": "min_guests",
+   "fieldtype": "Int",
+   "label": "Minimum Guests"
+  },
+  {
+   "fieldname": "color",
+   "fieldtype": "Color",
+   "label": "Planner Colour"
+  },
+  {
+   "fieldname": "cb_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "image",
+   "fieldtype": "Attach Image",
+   "label": "Image"
+  },
+  {
+   "fieldname": "cost_center",
+   "fieldtype": "Link",
+   "label": "Cost Center",
+   "options": "Cost Center"
+  },
+  {
+   "collapsible": 1,
+   "description": "Tick this if the hall is made by joining other halls (e.g. Hall A + Hall B). Booking a combined hall blocks every component hall, and booking any component blocks the combined hall.",
+   "fieldname": "sb_combined",
+   "fieldtype": "Section Break",
+   "label": "Combined Hall"
+  },
+  {
+   "fieldname": "is_combined",
+   "fieldtype": "Check",
+   "label": "Is Combined Hall"
+  },
+  {
+   "depends_on": "is_combined",
+   "fieldname": "components",
+   "fieldtype": "Table",
+   "label": "Component Halls",
+   "options": "Hall Component"
+  },
+  {
+   "fieldname": "sb_rates",
+   "fieldtype": "Section Break",
+   "label": "Rent by Shift"
+  },
+  {
+   "fieldname": "rates",
+   "fieldtype": "Table",
+   "label": "Shift Rates",
+   "options": "Hall Shift Rate"
+  },
+  {
+   "fieldname": "tab_facilities",
+   "fieldtype": "Tab Break",
+   "label": "Facilities"
+  },
+  {
+   "fieldname": "amenities",
+   "fieldtype": "Table",
+   "label": "Amenities",
+   "options": "Hall Amenity"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "label": "Description"
+  },
+  {
+   "fieldname": "tab_blackout",
+   "fieldtype": "Tab Break",
+   "label": "Closures"
+  },
+  {
+   "description": "Dates when this hall cannot be booked (maintenance, renovation).",
+   "fieldname": "blackouts",
+   "fieldtype": "Table",
+   "label": "Closed Dates",
+   "options": "Hall Blackout"
+  }
+ ],
+ "image_field": "image",
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-11 10:23:05.825135",
+ "modified_by": "Administrator",
+ "module": "Marriage Hall",
+ "name": "Hall",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hall Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hall Booking Officer"
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hall Accountant"
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Kitchen Supervisor"
+  }
+ ],
+ "search_fields": "hall_type,seating_capacity",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

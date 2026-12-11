@@ -1,0 +1,305 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "naming_series:",
+ "creation": "2026-12-11 10:23:05.825135",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "naming_series",
+  "customer_name",
+  "mobile_no",
+  "email_id",
+  "customer",
+  "cb_1",
+  "inquiry_date",
+  "source",
+  "referred_by",
+  "assigned_to",
+  "cb_2",
+  "status",
+  "next_follow_up",
+  "booking",
+  "sb_event",
+  "event_type",
+  "event_date",
+  "alternate_date",
+  "cb_3",
+  "shift",
+  "preferred_hall",
+  "expected_guests",
+  "cb_4",
+  "menu_package",
+  "budget",
+  "estimated_amount",
+  "availability_html",
+  "requirements",
+  "sb_follow",
+  "follow_ups",
+  "sb_lost",
+  "lost_reason",
+  "lost_remarks"
+ ],
+ "fields": [
+  {
+   "default": "HI-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Series",
+   "options": "HI-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "customer_name",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "label": "Customer Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "mobile_no",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "label": "Mobile",
+   "options": "Phone",
+   "reqd": 1
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email",
+   "options": "Email"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "label": "Existing Customer",
+   "options": "Customer"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Today",
+   "fieldname": "inquiry_date",
+   "fieldtype": "Date",
+   "label": "Inquiry Date",
+   "reqd": 1
+  },
+  {
+   "default": "Walk-in",
+   "fieldname": "source",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Source",
+   "options": "Walk-in\nPhone Call\nWhatsApp\nFacebook\nInstagram\nWebsite\nReferral\nRepeat Customer\nOther"
+  },
+  {
+   "depends_on": "eval:doc.source=='Referral'",
+   "fieldname": "referred_by",
+   "fieldtype": "Data",
+   "label": "Referred By"
+  },
+  {
+   "default": "__user",
+   "fieldname": "assigned_to",
+   "fieldtype": "Link",
+   "label": "Handled By",
+   "options": "User"
+  },
+  {
+   "fieldname": "cb_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "Open",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "Open\nFollow Up\nQuoted\nConverted\nLost"
+  },
+  {
+   "fieldname": "next_follow_up",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Next Follow Up"
+  },
+  {
+   "fieldname": "booking",
+   "fieldtype": "Link",
+   "label": "Booking",
+   "options": "Hall Booking",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_event",
+   "fieldtype": "Section Break",
+   "label": "Event Requirement"
+  },
+  {
+   "fieldname": "event_type",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Event Type",
+   "options": "Hall Event Type"
+  },
+  {
+   "fieldname": "event_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "Preferred Date"
+  },
+  {
+   "fieldname": "alternate_date",
+   "fieldtype": "Date",
+   "label": "Alternate Date"
+  },
+  {
+   "fieldname": "cb_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Link",
+   "label": "Shift",
+   "options": "Hall Shift"
+  },
+  {
+   "fieldname": "preferred_hall",
+   "fieldtype": "Link",
+   "label": "Preferred Hall",
+   "options": "Hall"
+  },
+  {
+   "fieldname": "expected_guests",
+   "fieldtype": "Int",
+   "label": "Expected Guests"
+  },
+  {
+   "fieldname": "cb_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "menu_package",
+   "fieldtype": "Link",
+   "label": "Menu Package",
+   "options": "Hall Menu Package"
+  },
+  {
+   "fieldname": "budget",
+   "fieldtype": "Currency",
+   "label": "Customer Budget"
+  },
+  {
+   "fieldname": "estimated_amount",
+   "fieldtype": "Currency",
+   "label": "Estimated Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "availability_html",
+   "fieldtype": "HTML",
+   "label": "Availability"
+  },
+  {
+   "fieldname": "requirements",
+   "fieldtype": "Small Text",
+   "label": "Other Requirements"
+  },
+  {
+   "fieldname": "sb_follow",
+   "fieldtype": "Section Break",
+   "label": "Follow Ups"
+  },
+  {
+   "fieldname": "follow_ups",
+   "fieldtype": "Table",
+   "label": "Follow Up Log",
+   "options": "Hall Inquiry Follow Up"
+  },
+  {
+   "depends_on": "eval:doc.status=='Lost'",
+   "fieldname": "sb_lost",
+   "fieldtype": "Section Break",
+   "label": "Lost"
+  },
+  {
+   "fieldname": "lost_reason",
+   "fieldtype": "Select",
+   "label": "Lost Reason",
+   "options": "\nDate Not Available\nPrice Too High\nChose Other Venue\nEvent Cancelled\nNo Response\nOther"
+  },
+  {
+   "fieldname": "lost_remarks",
+   "fieldtype": "Small Text",
+   "label": "Lost Remarks"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "links": [],
+ "modified": "2026-12-11 10:23:05.825135",
+ "modified_by": "Administrator",
+ "module": "Marriage Hall",
+ "name": "Hall Inquiry",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hall Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hall Booking Officer",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hall Accountant"
+  }
+ ],
+ "search_fields": "customer_name,mobile_no,event_date,status",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "customer_name",
+ "track_changes": 1
+}

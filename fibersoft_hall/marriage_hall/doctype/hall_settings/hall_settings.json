@@ -1,0 +1,373 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-12-11 10:23:05.825135",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tab_general",
+  "company",
+  "setup_html",
+  "cb_g1",
+  "default_customer_group",
+  "default_territory",
+  "cost_center",
+  "sb_booking",
+  "buffer_minutes",
+  "hold_days",
+  "min_advance_percent",
+  "cb_b1",
+  "discount_approval_limit",
+  "require_cnic",
+  "bill_minimum_guarantee",
+  "sb_peak",
+  "peak_days",
+  "cb_p1",
+  "seasons",
+  "tab_accounts",
+  "hall_rent_item",
+  "catering_item",
+  "damage_item",
+  "cancellation_item",
+  "cb_a1",
+  "default_mode_of_payment",
+  "security_deposit_account",
+  "damage_income_account",
+  "expense_account",
+  "taxes_and_charges",
+  "sb_stock",
+  "kitchen_warehouse",
+  "consumption_account",
+  "cb_s1",
+  "crockery_warehouse",
+  "tab_policy",
+  "payment_plan",
+  "cancellation_slabs",
+  "checklist",
+  "booking_terms",
+  "tab_notify",
+  "reminder_days",
+  "notify_email",
+  "whatsapp_template",
+  "whatsapp_help"
+ ],
+ "fields": [
+  {
+   "fieldname": "tab_general",
+   "fieldtype": "Tab Break",
+   "label": "General"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "reqd": 1
+  },
+  {
+   "fieldname": "setup_html",
+   "fieldtype": "HTML",
+   "label": "Setup Status"
+  },
+  {
+   "fieldname": "cb_g1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "default_customer_group",
+   "fieldtype": "Link",
+   "label": "Default Customer Group",
+   "options": "Customer Group"
+  },
+  {
+   "fieldname": "default_territory",
+   "fieldtype": "Link",
+   "label": "Default Territory",
+   "options": "Territory"
+  },
+  {
+   "fieldname": "cost_center",
+   "fieldtype": "Link",
+   "label": "Default Cost Center",
+   "options": "Cost Center"
+  },
+  {
+   "fieldname": "sb_booking",
+   "fieldtype": "Section Break",
+   "label": "Booking Rules"
+  },
+  {
+   "default": "30",
+   "description": "Minimum gap between two events in the same hall for cleaning and setup.",
+   "fieldname": "buffer_minutes",
+   "fieldtype": "Int",
+   "label": "Changeover Buffer (Minutes)"
+  },
+  {
+   "default": "3",
+   "description": "A tentative booking blocks the slot for this many days, then expires automatically.",
+   "fieldname": "hold_days",
+   "fieldtype": "Int",
+   "label": "Tentative Hold (Days)"
+  },
+  {
+   "default": "25",
+   "fieldname": "min_advance_percent",
+   "fieldtype": "Percent",
+   "label": "Minimum Advance % to Confirm"
+  },
+  {
+   "fieldname": "cb_b1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "10",
+   "fieldname": "discount_approval_limit",
+   "fieldtype": "Percent",
+   "label": "Max Discount % without Manager"
+  },
+  {
+   "fieldname": "require_cnic",
+   "fieldtype": "Check",
+   "label": "CNIC Mandatory on Booking"
+  },
+  {
+   "default": "1",
+   "description": "Final bill uses the higher of booked and actual guests.",
+   "fieldname": "bill_minimum_guarantee",
+   "fieldtype": "Check",
+   "label": "Bill at least the Booked Guests"
+  },
+  {
+   "fieldname": "sb_peak",
+   "fieldtype": "Section Break",
+   "label": "Peak Days & Seasons"
+  },
+  {
+   "default": "Friday\nSaturday\nSunday",
+   "description": "One weekday per line. Peak-day rent from the Hall applies on these days.",
+   "fieldname": "peak_days",
+   "fieldtype": "Small Text",
+   "label": "Peak Weekdays"
+  },
+  {
+   "fieldname": "cb_p1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "seasons",
+   "fieldtype": "Table",
+   "label": "Seasons",
+   "options": "Hall Season"
+  },
+  {
+   "fieldname": "tab_accounts",
+   "fieldtype": "Tab Break",
+   "label": "Accounts & Items"
+  },
+  {
+   "fieldname": "hall_rent_item",
+   "fieldtype": "Link",
+   "label": "Hall Rent Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "catering_item",
+   "fieldtype": "Link",
+   "label": "Catering (Per Head) Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "damage_item",
+   "fieldtype": "Link",
+   "label": "Damage Charges Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "cancellation_item",
+   "fieldtype": "Link",
+   "label": "Cancellation Charges Item",
+   "options": "Item"
+  },
+  {
+   "fieldname": "cb_a1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "default_mode_of_payment",
+   "fieldtype": "Link",
+   "label": "Default Mode of Payment",
+   "options": "Mode of Payment"
+  },
+  {
+   "fieldname": "security_deposit_account",
+   "fieldtype": "Link",
+   "label": "Security Deposit Account (Liability)",
+   "options": "Account"
+  },
+  {
+   "fieldname": "damage_income_account",
+   "fieldtype": "Link",
+   "label": "Damage Recovery Income Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "expense_account",
+   "fieldtype": "Link",
+   "label": "Default Event Expense Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "taxes_and_charges",
+   "fieldtype": "Link",
+   "label": "Sales Taxes Template",
+   "options": "Sales Taxes and Charges Template"
+  },
+  {
+   "fieldname": "sb_stock",
+   "fieldtype": "Section Break",
+   "label": "Kitchen & Stock"
+  },
+  {
+   "fieldname": "kitchen_warehouse",
+   "fieldtype": "Link",
+   "label": "Kitchen Store Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "consumption_account",
+   "fieldtype": "Link",
+   "label": "Food Consumption Account",
+   "options": "Account"
+  },
+  {
+   "fieldname": "cb_s1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "crockery_warehouse",
+   "fieldtype": "Link",
+   "label": "Crockery / Equipment Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "tab_policy",
+   "fieldtype": "Tab Break",
+   "label": "Policies"
+  },
+  {
+   "fieldname": "payment_plan",
+   "fieldtype": "Table",
+   "label": "Default Payment Plan",
+   "options": "Hall Payment Plan Term"
+  },
+  {
+   "description": "Refund % applied on the amount paid, based on how many days before the event the booking is cancelled. Below the lowest slab there is no refund.",
+   "fieldname": "cancellation_slabs",
+   "fieldtype": "Table",
+   "label": "Cancellation Refund Policy",
+   "options": "Hall Cancellation Slab"
+  },
+  {
+   "fieldname": "checklist",
+   "fieldtype": "Table",
+   "label": "Event Checklist Template",
+   "options": "Hall Checklist Template"
+  },
+  {
+   "fieldname": "booking_terms",
+   "fieldtype": "Text Editor",
+   "label": "Booking Terms & Conditions"
+  },
+  {
+   "fieldname": "tab_notify",
+   "fieldtype": "Tab Break",
+   "label": "Notifications"
+  },
+  {
+   "default": "3",
+   "fieldname": "reminder_days",
+   "fieldtype": "Int",
+   "label": "Event Reminder (Days Before)"
+  },
+  {
+   "fieldname": "notify_email",
+   "fieldtype": "Check",
+   "label": "Also Email Reminders"
+  },
+  {
+   "default": "Dear {customer_name}, your {event_type} at {hall} on {event_date} ({shift}) is {status}. Booking: {name}. Total: {grand_total}, Paid: {paid_amount}, Balance: {outstanding_amount}. Thank you!",
+   "fieldname": "whatsapp_template",
+   "fieldtype": "Small Text",
+   "label": "WhatsApp Confirmation Message"
+  },
+  {
+   "fieldname": "whatsapp_help",
+   "fieldtype": "HTML",
+   "label": "Placeholders",
+   "options": "<div class='text-muted small'>Placeholders: {name} {customer_name} {event_type} {hall} {event_date} {shift} {guests} {status} {grand_total} {paid_amount} {outstanding_amount}</div>"
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-11 10:23:05.825135",
+ "modified_by": "Administrator",
+ "module": "Marriage Hall",
+ "name": "Hall Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hall Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hall Accountant"
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hall Booking Officer"
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Kitchen Supervisor"
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

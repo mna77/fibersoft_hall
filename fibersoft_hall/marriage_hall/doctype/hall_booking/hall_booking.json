@@ -1,0 +1,925 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "naming_series:",
+ "creation": "2026-12-11 10:23:05.825135",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "tab_booking",
+  "naming_series",
+  "status_html",
+  "sb_customer",
+  "customer",
+  "customer_name",
+  "function_title",
+  "cb_c1",
+  "mobile_no",
+  "alternate_mobile",
+  "email_id",
+  "cb_c2",
+  "cnic",
+  "host_side",
+  "inquiry",
+  "sb_event",
+  "event_type",
+  "event_date",
+  "shift",
+  "cb_e1",
+  "hall",
+  "custom_timing",
+  "from_time",
+  "to_time",
+  "cb_e2",
+  "guests",
+  "hall_capacity",
+  "availability_html",
+  "start_datetime",
+  "end_datetime",
+  "sb_status",
+  "booking_status",
+  "booking_date",
+  "cb_s1",
+  "hold_until",
+  "confirmed_on",
+  "cb_s2",
+  "payment_status",
+  "booked_by",
+  "special_instructions",
+  "tab_menu",
+  "sb_rent",
+  "hall_rent",
+  "cb_r1",
+  "rent_basis",
+  "sb_menu",
+  "menu_package",
+  "package_rate",
+  "cb_m1",
+  "extra_rate_per_head",
+  "per_head_rate",
+  "cb_m2",
+  "food_amount",
+  "menu_items",
+  "sb_services",
+  "services",
+  "tab_billing",
+  "sb_totals",
+  "services_amount",
+  "gross_amount",
+  "discount_percent",
+  "discount_amount",
+  "cb_t1",
+  "net_amount",
+  "taxes_and_charges",
+  "tax_amount",
+  "grand_total",
+  "cb_t2",
+  "advance_required",
+  "paid_amount",
+  "refunded_amount",
+  "outstanding_amount",
+  "sb_schedule",
+  "manual_schedule",
+  "payment_schedule",
+  "sb_deposit",
+  "security_deposit",
+  "deposit_received",
+  "cb_d1",
+  "deposit_refunded",
+  "deposit_deducted",
+  "deposit_status",
+  "sb_invoice",
+  "sales_invoice",
+  "billed_amount",
+  "cb_i1",
+  "company",
+  "cost_center",
+  "tab_execution",
+  "sb_exec",
+  "actual_guests",
+  "event_started_on",
+  "cb_x1",
+  "completed_on",
+  "feedback_rating",
+  "feedback",
+  "sb_check",
+  "checklist",
+  "sb_inv",
+  "inventory_items",
+  "damage_amount",
+  "sb_kitchen",
+  "kitchen_html",
+  "tab_profit",
+  "profit_html",
+  "tab_cancel",
+  "cancellation_date",
+  "cancellation_reason",
+  "cb_cx",
+  "refund_percent",
+  "cancellation_charges",
+  "refund_amount",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "tab_booking",
+   "fieldtype": "Tab Break",
+   "label": "Booking"
+  },
+  {
+   "default": "HB-.YYYY.-.#####",
+   "fieldname": "naming_series",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Series",
+   "options": "HB-.YYYY.-.#####",
+   "reqd": 1
+  },
+  {
+   "fieldname": "status_html",
+   "fieldtype": "HTML",
+   "label": "Status Overview"
+  },
+  {
+   "fieldname": "sb_customer",
+   "fieldtype": "Section Break",
+   "label": "Customer"
+  },
+  {
+   "fieldname": "customer",
+   "fieldtype": "Link",
+   "in_global_search": 1,
+   "in_standard_filter": 1,
+   "label": "Customer",
+   "options": "Customer",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "customer.customer_name",
+   "fieldname": "customer_name",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "label": "Customer Name",
+   "read_only": 1
+  },
+  {
+   "description": "e.g. Ali weds Sara",
+   "fieldname": "function_title",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "label": "Function Title"
+  },
+  {
+   "fieldname": "cb_c1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "mobile_no",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "label": "Mobile",
+   "options": "Phone",
+   "reqd": 1
+  },
+  {
+   "fieldname": "alternate_mobile",
+   "fieldtype": "Data",
+   "label": "Alternate Mobile",
+   "options": "Phone"
+  },
+  {
+   "fieldname": "email_id",
+   "fieldtype": "Data",
+   "label": "Email",
+   "options": "Email"
+  },
+  {
+   "fieldname": "cb_c2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "13 digits, e.g. 34101-1234567-1",
+   "fieldname": "cnic",
+   "fieldtype": "Data",
+   "label": "CNIC"
+  },
+  {
+   "fieldname": "host_side",
+   "fieldtype": "Select",
+   "label": "Host Side",
+   "options": "\nBride Side\nGroom Side\nBoth\nNot Applicable"
+  },
+  {
+   "fieldname": "inquiry",
+   "fieldtype": "Link",
+   "label": "Inquiry",
+   "options": "Hall Inquiry",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_event",
+   "fieldtype": "Section Break",
+   "label": "Event"
+  },
+  {
+   "fieldname": "event_type",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Event Type",
+   "options": "Hall Event Type",
+   "reqd": 1
+  },
+  {
+   "fieldname": "event_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Event Date",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "shift",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Shift",
+   "options": "Hall Shift",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cb_e1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "hall",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Hall",
+   "options": "Hall",
+   "reqd": 1,
+   "search_index": 1
+  },
+  {
+   "description": "Tick to override the shift's start/end time",
+   "fieldname": "custom_timing",
+   "fieldtype": "Check",
+   "label": "Custom Timing"
+  },
+  {
+   "fieldname": "from_time",
+   "fieldtype": "Time",
+   "label": "Start Time",
+   "read_only_depends_on": "eval:!doc.custom_timing"
+  },
+  {
+   "fieldname": "to_time",
+   "fieldtype": "Time",
+   "label": "End Time",
+   "read_only_depends_on": "eval:!doc.custom_timing"
+  },
+  {
+   "fieldname": "cb_e2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "guests",
+   "fieldtype": "Int",
+   "label": "Booked Guests",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "hall.seating_capacity",
+   "fieldname": "hall_capacity",
+   "fieldtype": "Int",
+   "label": "Hall Seating",
+   "read_only": 1
+  },
+  {
+   "fieldname": "availability_html",
+   "fieldtype": "HTML",
+   "label": "Availability"
+  },
+  {
+   "fieldname": "start_datetime",
+   "fieldtype": "Datetime",
+   "hidden": 1,
+   "label": "Starts",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "end_datetime",
+   "fieldtype": "Datetime",
+   "hidden": 1,
+   "label": "Ends",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "sb_status",
+   "fieldtype": "Section Break",
+   "label": "Status"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "Tentative",
+   "fieldname": "booking_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Booking Status",
+   "options": "Tentative\nConfirmed\nIn Progress\nCompleted\nBilled\nCancelled\nExpired",
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "default": "Today",
+   "fieldname": "booking_date",
+   "fieldtype": "Date",
+   "label": "Booking Date",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cb_s1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "depends_on": "eval:doc.docstatus==0",
+   "description": "Tentative bookings block the slot until this date.",
+   "fieldname": "hold_until",
+   "fieldtype": "Date",
+   "label": "Hold Slot Until"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "confirmed_on",
+   "fieldtype": "Datetime",
+   "label": "Confirmed On",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_s2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "Unpaid",
+   "fieldname": "payment_status",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Payment Status",
+   "options": "Unpaid\nPartly Paid\nAdvance Received\nFully Paid\nRefunded",
+   "read_only": 1
+  },
+  {
+   "default": "__user",
+   "fieldname": "booked_by",
+   "fieldtype": "Link",
+   "label": "Booked By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "special_instructions",
+   "fieldtype": "Small Text",
+   "label": "Special Instructions"
+  },
+  {
+   "fieldname": "tab_menu",
+   "fieldtype": "Tab Break",
+   "label": "Menu & Services"
+  },
+  {
+   "fieldname": "sb_rent",
+   "fieldtype": "Section Break",
+   "label": "Hall Rent"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "hall_rent",
+   "fieldtype": "Currency",
+   "label": "Hall Rent"
+  },
+  {
+   "fieldname": "cb_r1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "rent_basis",
+   "fieldtype": "Data",
+   "label": "Rent Basis",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_menu",
+   "fieldtype": "Section Break",
+   "label": "Catering"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "menu_package",
+   "fieldtype": "Link",
+   "label": "Menu Package",
+   "options": "Hall Menu Package"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "package_rate",
+   "fieldtype": "Currency",
+   "label": "Package Rate / Head"
+  },
+  {
+   "fieldname": "cb_m1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "extra_rate_per_head",
+   "fieldtype": "Currency",
+   "label": "Extra Dishes / Head",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "per_head_rate",
+   "fieldtype": "Currency",
+   "label": "Effective Rate / Head",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_m2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "food_amount",
+   "fieldtype": "Currency",
+   "label": "Catering Amount",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "menu_items",
+   "fieldtype": "Table",
+   "label": "Menu",
+   "options": "Hall Booking Menu"
+  },
+  {
+   "fieldname": "sb_services",
+   "fieldtype": "Section Break",
+   "label": "Decor & Services"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "services",
+   "fieldtype": "Table",
+   "label": "Services",
+   "options": "Hall Booking Service"
+  },
+  {
+   "fieldname": "tab_billing",
+   "fieldtype": "Tab Break",
+   "label": "Charges & Payments"
+  },
+  {
+   "fieldname": "sb_totals",
+   "fieldtype": "Section Break",
+   "label": "Charges"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "services_amount",
+   "fieldtype": "Currency",
+   "label": "Services Amount",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "gross_amount",
+   "fieldtype": "Currency",
+   "label": "Gross Amount",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "discount_percent",
+   "fieldtype": "Percent",
+   "label": "Discount %"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "discount_amount",
+   "fieldtype": "Currency",
+   "label": "Discount Amount"
+  },
+  {
+   "fieldname": "cb_t1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "net_amount",
+   "fieldtype": "Currency",
+   "label": "Net Amount",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "taxes_and_charges",
+   "fieldtype": "Link",
+   "label": "Sales Taxes Template",
+   "options": "Sales Taxes and Charges Template"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "tax_amount",
+   "fieldtype": "Currency",
+   "label": "Tax (Estimated)",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "bold": 1,
+   "fieldname": "grand_total",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Grand Total",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_t2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "advance_required",
+   "fieldtype": "Currency",
+   "label": "Advance Required to Confirm",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "bold": 1,
+   "fieldname": "paid_amount",
+   "fieldtype": "Currency",
+   "label": "Paid Amount",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "refunded_amount",
+   "fieldtype": "Currency",
+   "label": "Refunded",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "bold": 1,
+   "fieldname": "outstanding_amount",
+   "fieldtype": "Currency",
+   "label": "Outstanding",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_schedule",
+   "fieldtype": "Section Break",
+   "label": "Payment Schedule"
+  },
+  {
+   "allow_on_submit": 1,
+   "description": "Untick to rebuild the schedule from the default payment plan whenever charges change.",
+   "fieldname": "manual_schedule",
+   "fieldtype": "Check",
+   "label": "Edit Schedule Manually"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "payment_schedule",
+   "fieldtype": "Table",
+   "label": "Payment Schedule",
+   "options": "Hall Booking Payment Term"
+  },
+  {
+   "fieldname": "sb_deposit",
+   "fieldtype": "Section Break",
+   "label": "Security Deposit (Refundable)"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "security_deposit",
+   "fieldtype": "Currency",
+   "label": "Security Deposit Required"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "deposit_received",
+   "fieldtype": "Currency",
+   "label": "Deposit Received",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_d1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "deposit_refunded",
+   "fieldtype": "Currency",
+   "label": "Deposit Refunded",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "deposit_deducted",
+   "fieldtype": "Currency",
+   "label": "Deducted for Damages",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "Not Required",
+   "fieldname": "deposit_status",
+   "fieldtype": "Select",
+   "label": "Deposit Status",
+   "options": "Not Required\nPending\nHeld\nSettled",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_invoice",
+   "fieldtype": "Section Break",
+   "label": "Final Bill"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "sales_invoice",
+   "fieldtype": "Link",
+   "label": "Final Invoice",
+   "options": "Sales Invoice",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "billed_amount",
+   "fieldtype": "Currency",
+   "label": "Billed Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_i1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company",
+   "remember_last_selected_value": 1,
+   "reqd": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "cost_center",
+   "fieldtype": "Link",
+   "label": "Cost Center",
+   "options": "Cost Center"
+  },
+  {
+   "fieldname": "tab_execution",
+   "fieldtype": "Tab Break",
+   "label": "Event Execution"
+  },
+  {
+   "fieldname": "sb_exec",
+   "fieldtype": "Section Break",
+   "label": "Event Day"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "actual_guests",
+   "fieldtype": "Int",
+   "label": "Actual Guests"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "event_started_on",
+   "fieldtype": "Datetime",
+   "label": "Event Started",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_x1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "completed_on",
+   "fieldtype": "Datetime",
+   "label": "Event Completed",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "feedback_rating",
+   "fieldtype": "Rating",
+   "label": "Customer Rating"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "feedback",
+   "fieldtype": "Small Text",
+   "label": "Customer Feedback"
+  },
+  {
+   "fieldname": "sb_check",
+   "fieldtype": "Section Break",
+   "label": "Checklist"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "checklist",
+   "fieldtype": "Table",
+   "label": "Checklist",
+   "options": "Hall Booking Checklist"
+  },
+  {
+   "fieldname": "sb_inv",
+   "fieldtype": "Section Break",
+   "label": "Crockery & Equipment Issued"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "inventory_items",
+   "fieldtype": "Table",
+   "label": "Equipment",
+   "options": "Hall Booking Inventory"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "damage_amount",
+   "fieldtype": "Currency",
+   "label": "Total Damage Charges",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sb_kitchen",
+   "fieldtype": "Section Break",
+   "label": "Kitchen Stock Reconciliation"
+  },
+  {
+   "fieldname": "kitchen_html",
+   "fieldtype": "HTML",
+   "label": "Kitchen"
+  },
+  {
+   "fieldname": "tab_profit",
+   "fieldtype": "Tab Break",
+   "label": "Profitability"
+  },
+  {
+   "fieldname": "profit_html",
+   "fieldtype": "HTML",
+   "label": "Profitability"
+  },
+  {
+   "fieldname": "tab_cancel",
+   "fieldtype": "Tab Break",
+   "label": "Cancellation"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "cancellation_date",
+   "fieldtype": "Date",
+   "label": "Cancelled On",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "cancellation_reason",
+   "fieldtype": "Small Text",
+   "label": "Reason",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_cx",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "refund_percent",
+   "fieldtype": "Percent",
+   "label": "Refund % Applied",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "cancellation_charges",
+   "fieldtype": "Currency",
+   "label": "Cancellation Charges",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "refund_amount",
+   "fieldtype": "Currency",
+   "label": "Refund Amount",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Hall Booking",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 0,
+ "is_calendar_and_gantt": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-12-11 10:23:05.825135",
+ "modified_by": "Administrator",
+ "module": "Marriage Hall",
+ "name": "Hall Booking",
+ "naming_rule": "By \"Naming Series\" field",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hall Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hall Booking Officer",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 0,
+   "delete": 0,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Hall Accountant",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Kitchen Supervisor",
+   "write": 1
+  }
+ ],
+ "search_fields": "customer_name,event_date,hall,mobile_no,booking_status",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "customer_name",
+ "track_changes": 1
+}

@@ -1,0 +1,36 @@
+{
+ "content": null,
+ "creation": "2026-12-11 10:00:00",
+ "docstatus": 0,
+ "doctype": "Page",
+ "icon": "dashboard",
+ "idx": 0,
+ "modified": "2026-12-11 10:00:00",
+ "modified_by": "Administrator",
+ "module": "Marriage Hall",
+ "name": "hall-dashboard",
+ "owner": "Administrator",
+ "page_name": "hall-dashboard",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Hall Manager"
+  },
+  {
+   "role": "Hall Booking Officer"
+  },
+  {
+   "role": "Hall Accountant"
+  },
+  {
+   "role": "Kitchen Supervisor"
+  }
+ ],
+ "script": null,
+ "standard": "Yes",
+ "style": null,
+ "system_page": 0,
+ "title": "Hall Dashboard"
+}
